@@ -102,7 +102,7 @@
     "@commitlint/cli": "^21.2.3",
     "@commitlint/config-conventional": "^21.2.3",
     "@htnabe/prettier-plugin-go-template": "^0.0.5",
-    "@htnabe/prettier-plugin-hugo-post": "^0.0.2",
+    "@htnabe/prettier-plugin-hugo-post": "^0.0.3",
     "@lezer/common": "^1.5.3",
     "@lezer/highlight": "^1.2.5",
     "@poliklot/prettier-plugin-handlebars": "^0.4.1",
